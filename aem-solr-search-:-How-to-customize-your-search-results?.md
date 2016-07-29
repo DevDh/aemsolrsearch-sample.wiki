@@ -55,10 +55,12 @@ https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/searchresu
 # Improve the Search Relevancy
 Referring the Apache Solr's [solrconfig.xml](https://github.com/headwirecom/aem-solr-search/blob/master/aemsolrsearch-vagrant/solr-home/configsets/geomtrixx/conf/solrconfig.xml), you can define your own request handler to define how you want to score or boost your search results to improve the relevancy.
 
-In our example, we have added a new request handler in [solrconfig.xml](https://github.com/headwirecom/aem-solr-search/blob/master/aemsolrsearch-vagrant/solr-home/configsets/geomtrixx/conf/solrconfig.xml) and defined the field level boosting
+In our example, we have added a new request handler in [solrconfig.xml](https://github.com/headwirecom/aem-solr-search/blob/master/aemsolrsearch-vagrant/solr-home/configsets/geomtrixx/conf/solrconfig.xml) and defined the boost on non-empty body field:
 ![request handler](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/requestHandler-solrconfigXml.png)
 
-
+### Search Results after boosting
+Here is the how the search results would render:
+![Improved Search Results](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/relevantsearchresults.png)
 
 ## Some Important Links
 
