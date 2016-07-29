@@ -40,7 +40,6 @@ https://github.com/DevDh/aemsolrsearch-sample/blob/master/ui.apps/src/main/conte
 ### Code Snippet for search results card
 
 ![searchresults-card](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/searchresults-card.png)
-Image Source: https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/searchresults-card.png
 
 ### Handling the image rendering
 For the search results containing the images, the code example above is utilizing the Named Transform Image Servlet  that comes with the ACS Commons Package to cover the search result card space.
