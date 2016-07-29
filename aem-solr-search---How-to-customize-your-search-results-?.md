@@ -69,13 +69,11 @@ Learn more about the aem-solr-search project
 The source code of aem-solr-search is available on github:<br>
 https://github.com/headwirecom/aem-solr-search
 
-The related source code is available on Github
+The related source code is available on Github<br>
 https://github.com/DevDh/aemsolrsearch-sample
 
-RequestHandler example in solrconfig.xml:
-
-To learn more about designing the solr schema:
+To learn more about designing the solr schema:<br>
 https://wiki.apache.org/solr/SchemaXml
 
-To learn more about solrconfig.xml
+To learn more about solrconfig.xml<br>
 https://cwiki.apache.org/confluence/display/solr/Configuring+solrconfig.xml
