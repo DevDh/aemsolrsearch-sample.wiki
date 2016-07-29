@@ -35,7 +35,7 @@ The above search controller is provided by the aem-solr-search project itself, a
 ui.apps: In this project, this module provides an example of how to extend aem-solr-search's search controller and how to modify/customize the search results cards based on the requirements.
 
 ### Reference code:
-You can reference the code of [search results widget](https://github.com/DevDh/aemsolrsearch-sample/blob/master/ui.apps/src/main/content/jcr_root/apps/aemsolrsearch-sample/components/search/samplesearchcontroller/widgets/searchresults_widget.jsp).
+You can reference the code of [search results widget](https://github.com/DevDh/aemsolrsearch-sample/blob/master/ui.apps/src/main/content/jcr_root/apps/aemsolrsearch-sample/components/search/samplesearchcontroller/widgets/searchresults_widget.jsp). The search results card are the templates of how your search results will get rendered. Based on your search results data, you can define the search results card templates accordingly.
 
 ### Code Snippet for search results card
 
@@ -53,7 +53,10 @@ While installing and running aemsolrsearch-sample with the sample data using Run
 https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/searchresults-beforerelevancy.png
 
 # Improve the Search Relevancy
+Referring the Apache Solr's [solrconfig.xml](https://github.com/headwirecom/aem-solr-search/blob/master/aemsolrsearch-vagrant/solr-home/configsets/geomtrixx/conf/solrconfig.xml), you can define your own request handler to define how you want to score or boost your search results to improve the relevancy.
 
+In our example, we have used the 
+![request handler](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/requestHandler-solrconfigXml.png)
 
 
 
