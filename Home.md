@@ -24,6 +24,8 @@ Referring the Search Controller Widgets, you can define your own search controll
 
 As an example, you can create a new Search Controller, as below:
 
+![new-searchcontroller](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/new-searchcontroller.png)
+
 sling:resourceSuperType="aemsolrsearch/components/ajax-solr/searchcontroller"
 
 The above search controller is provided by the aem-solr-search project itself, and we can inherit this search controller.
@@ -37,6 +39,7 @@ https://github.com/DevDh/aemsolrsearch-sample/blob/master/ui.apps/src/main/conte
 
 Code Snippet for search results card
 
+![searchresults-card](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/searchresults-card.png)
 Image Source: https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/searchresults-card.png
 
 Handling the image rendering
