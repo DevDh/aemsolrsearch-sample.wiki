@@ -50,7 +50,7 @@ For the search results containing the images, the code example above is utilizin
 
 ### Search Results
 While installing and running aemsolrsearch-sample with the sample data using Running An Example steps, this is how the search results get rendered:
-https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/searchresults-beforerelevancy.png
+![Search Results](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/searchresults-beforerelevancy.png)
 
 # Improve the Search Relevancy
 Referring the Apache Solr's [solrconfig.xml](https://github.com/headwirecom/aem-solr-search/blob/master/aemsolrsearch-vagrant/solr-home/configsets/geomtrixx/conf/solrconfig.xml), you can define your own request handler to define how you want to score or boost your search results to improve the relevancy.
