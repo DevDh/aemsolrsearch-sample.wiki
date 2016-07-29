@@ -30,22 +30,24 @@ sling:resourceSuperType="aemsolrsearch/components/ajax-solr/searchcontroller"
 
 The above search controller is provided by the aem-solr-search project itself, and we can inherit this search controller.
 
-Customize the Search Result cards
+## Customize the Search Result cards
 
 ui.apps: In this project, this module provides an example of how to extend aem-solr-search's search controller and how to modify/customize the search results cards based on the requirements.
 
-Reference code:
+### Reference code:
 https://github.com/DevDh/aemsolrsearch-sample/blob/master/ui.apps/src/main/content/jcr_root/apps/aemsolrsearch-sample/components/search/samplesearchcontroller/widgets/searchresults_widget.jsp
 
-Code Snippet for search results card
+### Code Snippet for search results card
 
 ![searchresults-card](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/searchresults-card.png)
 Image Source: https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/searchresults-card.png
 
-Handling the image rendering
+### Handling the image rendering
 For the search results containing the images, the code example above is utilizing the Named Transform Image Servlet  that comes with the ACS Commons Package to cover the search result card space.
 
-Example related configurations:
+### Example related configurations:
+[Image Transformation Factory](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/NamedFactory.png)
+[Image Configurations](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/NamedImageConfig.png)
 
 While installing and running aemsolrsearch-sample with the sample data using Running An Example steps, this is how the search results get rendered:
 
