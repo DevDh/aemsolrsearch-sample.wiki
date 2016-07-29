@@ -75,3 +75,8 @@ https://wiki.apache.org/solr/SchemaXml
 
 To learn more about solrconfig.xml<br>
 https://cwiki.apache.org/confluence/display/solr/Configuring+solrconfig.xml
+
+
+#For More Information
+
+Send an email to pd@headwire.com.
