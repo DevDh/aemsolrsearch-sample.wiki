@@ -66,7 +66,7 @@ TODO
 Learn more about the aem-solr-search project
 [aem solr search](http://www.aemsolrsearch.com)
 
-The source code of aem-solr-search is available on github:
+The source code of aem-solr-search is available on github:<br>
 https://github.com/headwirecom/aem-solr-search
 
 The related source code is available on Github
