@@ -46,8 +46,8 @@ Image Source: https://github.com/DevDh/aemsolrsearch-sample/blob/master/screensh
 For the search results containing the images, the code example above is utilizing the Named Transform Image Servlet  that comes with the ACS Commons Package to cover the search result card space.
 
 ### Example related configurations:
-[Image Transformation Factory](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/NamedFactory.png)
-[Image Configurations](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/NamedImageConfig.png)
+![Image Transformation Factory](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/NamedFactory.png)
+![Image Configurations](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/NamedImageConfig.png)
 
 While installing and running aemsolrsearch-sample with the sample data using Running An Example steps, this is how the search results get rendered:
 
