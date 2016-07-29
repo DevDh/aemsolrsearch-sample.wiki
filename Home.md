@@ -14,8 +14,8 @@ https://github.com/headwirecom/aem-solr-search/blob/master/README.md
 ## Apache Solr Configurations
 The aem-solr-search provide the solr configuration files, which can be modified based on your requirements. The Solr contains the schema.xml that can be modified based on the documents that you want to index. Each document has fields that can be predefined in your solr’s schema.xml.
 
-- schema.xml
-- solrconfig.xml
+- [schema.xml](https://github.com/headwirecom/aem-solr-search/blob/master/aemsolrsearch-vagrant/solr-home/configsets/geomtrixx/conf/schema.xml)
+- [solrconfig.xml](https://github.com/headwirecom/aem-solr-search/blob/master/aemsolrsearch-vagrant/solr-home/configsets/geomtrixx/conf/solrconfig.xml)
 
 ## New Search Controller
 The aem-solr-search includes the search controller that includes all the widgets that we can include on any web page.
