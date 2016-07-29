@@ -22,7 +22,7 @@ The aem-solr-search includes the search controller that includes all the widgets
 
 Referring the Search Controller Widgets, you can define your own search controller with your own customized widgets.
 
-As an example, you can create a new Search Controller, as below:
+For an example, you can refer a [new Search Controller](https://github.com/DevDh/aemsolrsearch-sample/tree/master/ui.apps/src/main/content/jcr_root/apps/aemsolrsearch-sample/components/search/samplesearchcontroller), defined as below:
 
 ![new-searchcontroller](https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/new-searchcontroller.png)
 
