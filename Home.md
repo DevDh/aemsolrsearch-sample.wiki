@@ -58,7 +58,7 @@ https://github.com/DevDh/aemsolrsearch-sample/blob/master/screenshots/searchresu
 # Improve the Search Relevancy
 
 Solr Request Handler
-The aem-solr-search solr configurations include solrconfig.xml,  which provides the capability to define your own requestHandler. In our example, we are having the new search handler '/geometrixx-media-search’.
+TODO
 
 
 # Some Important Links
