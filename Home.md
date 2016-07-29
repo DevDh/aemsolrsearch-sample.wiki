@@ -1,4 +1,4 @@
-This project is basically an add-on package on top of aem-solr-search project (headwire Inc.) that not only shows how the the AEM and Solr Integration actually works, it also includes how to add and customize the relevancy to your search results and make the search results more meaningful and presentable.
+This project is basically an add-on package on top of [aem-solr-search](aemsolrsearch.com) (headwire Inc.) that not only shows how the the AEM and Solr Integration actually works, it also includes how to add and customize the relevancy to your search results and make the search results more meaningful and presentable.
 
 # Requirements
 * Java 7 or greater
